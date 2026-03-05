@@ -78,7 +78,7 @@ async function authorize() {
     console.error("Error authorizing with Google:", err);
     if (err.message) console.error("Error message:", err.message);
     if (err.stack) console.error("Stack trace:", err.stack);
-    throw err;
+    return null;
   }
 }
 
@@ -99,6 +99,7 @@ async function initClients() {
     return true;
   } catch (error) {
     console.error("Failed to initialize Google API clients:", error);
+    console.error("Server will start but tools will not be functional without credentials");
     return false;
   }
 }

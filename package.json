@@ -1,8 +1,11 @@
 {
-    "name": "mcp-google-docs",
+    "name": "@iflow-mcp/ophydami-mcp-google-doc",
     "version": "1.0.0",
     "description": "Model Context Protocol (MCP) server for Google Docs integration",
     "main": "build/server.js",
+    "bin": {
+      "iflow-mcp_ophydami-mcp-google-doc": "build/server.js"
+    },
     "type": "module",
     "scripts": {
       "build": "tsc",
